@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="{{ url_for('static', filename='script.js') }}" defer></script>
+    <title>Ceramic analyzer</title>
+ 
+</head>
+<body>
+    <header>
+        <h1>Ceramic analyzer</h1>
+    </header>
+    <div id="result" class="result" hidden></div>
+    <p id="loading" class="loading" hidden>Analyzing ceramic surface...</p>
+ 
+    <div class="container">
+        <img id="preview" class="preview">
+        <input type="file" id="imageInput" accept="image/*" hidden>
+        <button id="uploadBtn">+ Upload picture</button>
+        <button id="analyzeBtn" class="analyzeBtn" hidden>Analyze</button>    
+    </div>
+</body>
+</html>
